@@ -1,0 +1,12 @@
+Posibles mejoras:
+Menú inicio
+Idioma
+Tiempo real verde y rojo si acietas o fallas
+Contador tiempo real
+Textos más largos y animación de progreso
+
+Posibles modos:
+Individual
+Multijugador
+Contra reloj
+Niveles
